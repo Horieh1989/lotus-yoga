@@ -673,22 +673,21 @@ td:last-child {
 }
 
 /* ---------- Instagram icon ---------- */
-/* Round icon button in the footer */
+/* Icon button in the footer */
 .social {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
+  display: inline-block;
   margin-top: 0.4rem;
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  border-radius: 50%;
-  transition: background 0.15s, color 0.15s;
+  transition: transform 0.15s;
 }
 
 .social:hover {
-  background: #ffffff;
-  color: var(--green-dark);
+  transform: translateY(-2px);
+}
+
+/* The icon has its own round corners */
+.social img,
+.icon-link img {
+  border-radius: 0;
 }
 
 /* Icon with text next to it (contact page) */
