@@ -671,3 +671,39 @@ td:last-child {
     transform: none;
   }
 }
+
+/* ---------- Instagram icon ---------- */
+/* Round icon button in the footer */
+.social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-top: 0.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  transition: background 0.15s, color 0.15s;
+}
+
+.social:hover {
+  background: #ffffff;
+  color: var(--green-dark);
+}
+
+/* Icon with text next to it (contact page) */
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Text that only screen readers read. It tells blind visitors what the icon means. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
