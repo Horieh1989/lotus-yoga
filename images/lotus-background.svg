@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -270 480 340" width="960" height="680" role="img" aria-label="Lotus flower">
+  <!-- A simple lotus flower. Seven petals: the back ones are drawn first, the middle one last. -->
+  <g fill="#a4553b" fill-opacity="0.16" stroke="#a4553b" stroke-width="3" stroke-linejoin="round">
+    <path d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(-76) scale(0.74)"/>
+    <path d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(76) scale(0.74)"/>
+    <path d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(-51) scale(0.86)"/>
+    <path d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(51) scale(0.86)"/>
+    <path d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(-26) scale(0.95)"/>
+    <path d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(26) scale(0.95)"/>
+    <path d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z"/>
+  </g>
+  <!-- Water lines under the flower -->
+  <g fill="none" stroke="#a4553b" stroke-width="3" stroke-linecap="round">
+    <path d="M-200,22 Q0,52 200,22"/>
+    <path d="M-120,44 Q0,62 120,44"/>
+  </g>
+</svg>

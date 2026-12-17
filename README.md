@@ -23,7 +23,6 @@ Search all files for `[` in VS Code (Ctrl+Shift+F). Every `[...]` is a fact that
 
 - School, city, year, hours and certificates in `about.html`
 - Places in the weekly schedule in `classes.html`
-- City in `contact.html`
 
 Also:
 

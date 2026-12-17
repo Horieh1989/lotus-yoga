@@ -6,13 +6,17 @@
   <title>Gallery - Marigold Yoga</title>
   <meta name="description" content="Pictures from group yoga classes and private yoga classes.">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <meta name="theme-color" content="#faf6f0">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">Marigold <span>Yoga</span></a>
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="36" height="36">Marigold <span>Yoga</span></a>
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Open the menu">
+      <label class="menu-button" for="menu-toggle" aria-hidden="true">Menu</label>
       <nav aria-label="Main menu">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -78,9 +82,31 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand"><img src="images/logo.svg" alt="" width="32" height="32">Marigold <span>Yoga</span></p>
+        <p>Yoga with Fariba Safari, in Gothenburg and online.</p>
+      </div>
+      <nav aria-label="Footer menu">
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="classes.html">Classes and events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="info.html">Good to know</a></li>
+          <li><a href="contact.html">Book and contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <p><a href="mailto:faribasafari116@gmail.com">faribasafari116@gmail.com</a></p>
+        <p>Gothenburg (G&ouml;teborg), Sweden</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
       <p>&copy; 2026 Marigold Yoga, Fariba Safari</p>
-      <p><a href="mailto:faribasafari116@gmail.com">faribasafari116@gmail.com</a></p>
+      <p>This site uses no cookies.</p>
     </div>
   </footer>
 </body>
