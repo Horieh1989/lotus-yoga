@@ -20,15 +20,14 @@ Plain HTML and CSS. Nothing to install. Open `index.html` in a browser to see it
 
 Search all files for `[` in VS Code (Ctrl+Shift+F). Every `[...]` is a fact that is still missing:
 
-- `[Teacher name]` on every page
 - School, city, year, hours and certificates in `about.html`
-- Days, places, events and prices in `classes.html`
+- Days, places and events in `classes.html`
 - City in `contact.html`
 
 Also:
 
-- Replace `name@example.com` with her real email in all files (Ctrl+Shift+H).
 - The text under "My story" in `about.html` is sample text. Replace it with her own story.
+- The prices in `classes.html` are sample prices, based on usual yoga prices in Sweden in December 2026. She must check them, and say if tax (moms) is included.
 - Replace the placeholder pictures in `images/` with real photos, and change the file names in `src` and the `alt` texts.
 
 ## Later

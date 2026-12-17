@@ -162,6 +162,14 @@ a:focus-visible,
   align-items: center;
 }
 
+/* The home picture is tall, so it gets a limit on its height.
+   The whole photo is shown, nothing is cut off. */
+.hero-picture {
+  width: auto;
+  max-height: 620px;
+  margin: 0 auto;
+}
+
 /* On a phone the portrait should not fill the whole screen */
 @media (max-width: 799px) {
   .split-narrow-picture img {
