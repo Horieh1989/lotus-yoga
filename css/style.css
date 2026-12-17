@@ -316,6 +316,26 @@ th {
   border-radius: 0 var(--radius) var(--radius) 0;
 }
 
+/* ---------- Questions and answers ---------- */
+/* Each question opens when you click it. This is built into HTML: <details> and <summary>. */
+.faq details {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.faq details p {
+  margin: 0.75rem 0 0;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--line);
@@ -335,4 +355,14 @@ th {
 
 .footer-inner p {
   margin: 0;
+}
+
+/* Two text columns that both start at the top */
+.split-top {
+  align-items: start;
+}
+
+/* A note inside a white section gets the cream colour, so it stands out */
+.section-alt .note {
+  background: var(--bg);
 }

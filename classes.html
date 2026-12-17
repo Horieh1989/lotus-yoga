@@ -19,6 +19,7 @@
           <li><a href="about.html">About</a></li>
           <li><a href="classes.html" aria-current="page">Classes and events</a></li>
           <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="info.html">Good to know</a></li>
           <li><a href="contact.html">Book and contact</a></li>
         </ul>
       </nav>
@@ -30,6 +31,27 @@
       <div class="container">
         <h1>Classes and events</h1>
         <p class="lead">All classes are calm, clear and open to every level. Choose a group class, a private class, an online class or an event.</p>
+
+        <!-- SAMPLE: these are common kinds of yoga. Keep only the kinds Fariba really teaches. -->
+        <h2 id="kinds">Kinds of yoga</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Hatha yoga</h3>
+            <p>Slow and steady. We stay in each pose for some breaths. A good start for beginners.</p>
+          </article>
+          <article class="card">
+            <h3>Vinyasa flow</h3>
+            <p>We move from pose to pose together with the breath. A little more active.</p>
+          </article>
+          <article class="card">
+            <h3>Yin yoga</h3>
+            <p>Still and quiet. We stay in each pose for a few minutes, close to the floor.</p>
+          </article>
+          <article class="card">
+            <h3>Breathing and meditation</h3>
+            <p>Simple breathing exercises (pranayama) and a short meditation to calm the mind.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -39,7 +61,7 @@
           <h2>Group classes</h2>
           <p>We start with breathing, move through standing and sitting poses, and end with a long rest.</p>
           <p>The groups are small, so I can see and help each person. Wear comfortable clothes, and bring a mat if you have one.</p>
-          <p><strong>When and where:</strong> [days, times and place]</p>
+          <p>You find the days and times in the <a href="#schedule">weekly schedule</a>.</p>
           <a class="button" href="contact.html">Book a group class</a>
         </div>
         <img src="images/group-1.svg" alt="A group doing yoga together" width="1200" height="800">
@@ -71,27 +93,74 @@
       </div>
     </section>
 
-    <section class="section" id="events">
+    <section class="section" id="schedule">
       <div class="container">
-        <h2>Coming events</h2>
-        <p>I hold workshops and yoga events during the year. I also come to companies, parties and retreats.</p>
-        <!-- Copy one <article> block for each new event. Remove the blocks when there are no events. -->
-        <div class="cards">
-          <article class="card">
-            <h3>[Event name]</h3>
-            <p>[Date and time]<br>[Place or "Online"]</p>
-            <p>[One or two lines about the event.]</p>
-          </article>
-          <article class="card">
-            <h3>[Event name]</h3>
-            <p>[Date and time]<br>[Place or "Online"]</p>
-            <p>[One or two lines about the event.]</p>
-          </article>
+        <h2>Weekly schedule</h2>
+        <div class="table-wrap">
+          <table>
+            <!-- SAMPLE SCHEDULE: the days and times are examples. Fariba must write her real ones. -->
+            <caption>All group classes are 60 minutes. Please book before you come.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Time</th>
+                <th scope="col">Class</th>
+                <th scope="col">Place</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monday</td>
+                <td>18:00 - 19:00</td>
+                <td>Hatha yoga, all levels</td>
+                <td>[place]</td>
+              </tr>
+              <tr>
+                <td>Wednesday</td>
+                <td>18:00 - 19:00</td>
+                <td>Vinyasa flow</td>
+                <td>[place]</td>
+              </tr>
+              <tr>
+                <td>Thursday</td>
+                <td>19:00 - 20:00</td>
+                <td>Hatha yoga, all levels</td>
+                <td>Online</td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>10:00 - 11:00</td>
+                <td>Yin yoga and breathing</td>
+                <td>[place]</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="prices">
+    <section class="section section-alt" id="events">
+      <div class="container">
+        <h2>Coming events</h2>
+        <p>I hold workshops and yoga events during the year. I also come to companies, parties and retreats.</p>
+        <p class="note"><strong>New events are coming soon.</strong> Nothing is planned right now. The latest information about new events will be here first, so come back and look again.</p>
+        <p>Do you want to know when a new event is ready? <a href="mailto:faribasafari116@gmail.com?subject=Tell%20me%20about%20new%20events">Send me an email</a> and I will tell you.</p>
+
+        <!-- WHEN THERE IS AN EVENT: remove the "coming soon" note above,
+             take away the comment marks around this block, and fill it in.
+             Copy one <article> block for each event.
+        <div class="cards">
+          <article class="card">
+            <h3>Event name</h3>
+            <p>Date and time<br>Place or "Online"</p>
+            <p>One or two lines about the event.</p>
+          </article>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <section class="section" id="prices">
       <div class="container">
         <h2>Prices</h2>
         <div class="table-wrap">
