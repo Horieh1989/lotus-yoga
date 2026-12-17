@@ -1,32 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64" width="64" height="64" role="img" aria-label="Marigold flower">
-  <!-- A marigold flower: 12 outer petals, 8 inner petals and a round middle -->
-  <defs>
-    <path id="outer" d="M0,-9 C6.5,-14 6.5,-25 0,-30 C-6.5,-25 -6.5,-14 0,-9 Z"/>
-    <path id="inner" d="M0,-5 C4.5,-9 4.5,-16 0,-20 C-4.5,-16 -4.5,-9 0,-5 Z"/>
-  </defs>
-  <g fill="#e0a23a" stroke="#a4553b" stroke-width="1.2" stroke-linejoin="round">
-    <use href="#outer" transform="rotate(0)"/>
-    <use href="#outer" transform="rotate(30)"/>
-    <use href="#outer" transform="rotate(60)"/>
-    <use href="#outer" transform="rotate(90)"/>
-    <use href="#outer" transform="rotate(120)"/>
-    <use href="#outer" transform="rotate(150)"/>
-    <use href="#outer" transform="rotate(180)"/>
-    <use href="#outer" transform="rotate(210)"/>
-    <use href="#outer" transform="rotate(240)"/>
-    <use href="#outer" transform="rotate(270)"/>
-    <use href="#outer" transform="rotate(300)"/>
-    <use href="#outer" transform="rotate(330)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-175 -275 350 350" width="64" height="64" role="img" aria-label="Lotus flower">
+  <!-- A small lotus flower: five petals and a water line. The back petals are drawn first. -->
+  <g stroke="#a4553b" stroke-width="11" stroke-linejoin="round">
+    <path fill="#efc27c" d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(-64) scale(0.78)"/>
+    <path fill="#efc27c" d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(64) scale(0.78)"/>
+    <path fill="#e0a23a" d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(-33) scale(0.9)"/>
+    <path fill="#e0a23a" d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z" transform="rotate(33) scale(0.9)"/>
+    <path fill="#cf7b2c" d="M0,0 C-62,-70 -52,-170 0,-240 C52,-170 62,-70 0,0 Z"/>
   </g>
-  <g fill="#cf7b2c" stroke="#a4553b" stroke-width="1" stroke-linejoin="round">
-    <use href="#inner" transform="rotate(22.5)"/>
-    <use href="#inner" transform="rotate(67.5)"/>
-    <use href="#inner" transform="rotate(112.5)"/>
-    <use href="#inner" transform="rotate(157.5)"/>
-    <use href="#inner" transform="rotate(202.5)"/>
-    <use href="#inner" transform="rotate(247.5)"/>
-    <use href="#inner" transform="rotate(292.5)"/>
-    <use href="#inner" transform="rotate(337.5)"/>
-  </g>
-  <circle r="5" fill="#a4553b"/>
+  <path d="M-150,34 Q0,62 150,34" fill="none" stroke="#a4553b" stroke-width="11" stroke-linecap="round"/>
 </svg>
